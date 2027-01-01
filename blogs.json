@@ -1,0 +1,230 @@
+{
+  "posts": [
+    {
+      "slug": "ai-is-merging-roles-go-deeper-in-your-domain",
+      "title": "AI Is Merging Roles. Why Going Deeper in Your Domain Matters",
+      "date": "2027-01-01",
+      "category": "AI & Future of Work",
+      "readTime": "5 min read",
+      "excerpt": "As AI takes on more tasks across traditional job boundaries, professionals can build an advantage by developing deeper domain knowledge—not just learning another tool.",
+      "published": true,
+      "featured": true,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "For years, organisations have divided work into clearly defined roles. A business analyst gathers requirements, a designer creates experiences, a developer builds software, a tester checks quality and a product manager connects the work to business goals. The boundaries were never perfect, but they helped organise teams."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI is beginning to change that structure. A single person can now use AI to research a problem, draft requirements, create a prototype, analyse data, prepare test scenarios and communicate findings. Tasks that once moved across several people or teams can increasingly be supported by one person using a set of AI tools."
+        },
+        {
+          "type": "paragraph",
+          "text": "This does not mean every role will disappear or that everyone will become a one-person department. It does mean that some task boundaries are becoming more flexible. The value of a professional may depend less on performing one isolated activity and more on understanding the full problem and guiding work from idea to outcome."
+        },
+        {
+          "type": "heading",
+          "text": "The shift: from task expertise to domain understanding"
+        },
+        {
+          "type": "paragraph",
+          "text": "When AI makes it easier to produce a first draft, a prototype or an analysis, knowing how to operate a tool is only the starting point. The harder question is whether the output is right for the business situation. That requires domain knowledge."
+        },
+        {
+          "type": "paragraph",
+          "text": "Domain knowledge means understanding how a particular industry or business area actually works: its customers, processes, terminology, economics, systems, constraints, regulations, risks and measures of success. It helps a professional recognise what matters, identify what is missing and spot an answer that sounds convincing but does not fit reality."
+        },
+        {
+          "type": "heading",
+          "text": "Think vertically, while staying connected horizontally"
+        },
+        {
+          "type": "paragraph",
+          "text": "A useful career shape is T-shaped. Build broad awareness of adjacent disciplines so you can collaborate across functions, but develop depth in one domain where you understand the work unusually well. For example, someone working in digital ordering could go deeper into the order-to-cash journey, customer ordering behaviour, fulfilment constraints, ERP integration, exception handling and the business impact of delays."
+        },
+        {
+          "type": "paragraph",
+          "text": "With that understanding, AI becomes more useful. You can ask better questions, give it the right context, evaluate its recommendations and decide where human or specialist review is necessary. Without domain depth, it is easy to generate a polished answer to the wrong problem."
+        },
+        {
+          "type": "heading",
+          "text": "How to build that depth"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Learn the complete business process, not only the tasks assigned to your current role.",
+            "Understand the customer: what they value, where they struggle and what creates or destroys trust.",
+            "Study the systems, data, rules and exceptions that shape decisions in your domain.",
+            "Connect your work to business measures such as cost, revenue, risk, speed, quality or customer experience.",
+            "Use AI to explore and practise, but validate important conclusions with evidence and experienced people."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Depth does not mean becoming narrow"
+        },
+        {
+          "type": "paragraph",
+          "text": "Going deeper vertically should not make us less collaborative. In fact, strong domain knowledge can make collaboration more valuable because we can explain trade-offs, understand other functions and connect their priorities to the overall outcome. The goal is not to know everything. It is to become someone who understands a meaningful problem deeply and can work with others to solve it."
+        },
+        {
+          "type": "quote",
+          "text": "In an AI-enabled workplace, tools may make tasks easier to access. Domain understanding helps you know which tasks are worth doing, what good looks like and whether the result will work in the real world."
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical career question is changing. Instead of asking only, “Which tool should I learn next?”, ask, “Which customer, industry, process or business problem can I understand more deeply than I do today?” Combine that depth with AI fluency, communication and collaboration. That is a more durable way to stay relevant as roles continue to evolve."
+        }
+      ]
+    },
+    {
+      "slug": "communication-is-a-core-skill-in-ai-workplace",
+      "title": "Why Communication Becomes a Core Skill in the AI Workplace",
+      "date": "2027-01-01",
+      "category": "Communication",
+      "readTime": "4 min read",
+      "excerpt": "AI can draft the message, summarise the meeting and prepare the presentation. People still need to create shared understanding and help others act on the information.",
+      "published": true,
+      "featured": false,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "AI can now help us write emails, summarise long documents, prepare presentations and turn rough ideas into structured plans. That is useful, but it can create a misleading impression: that communication is becoming less important because machines can produce more words."
+        },
+        {
+          "type": "paragraph",
+          "text": "In practice, producing a message and communicating successfully are not the same thing. Communication succeeds when people understand what matters, know what is expected and can decide what to do next."
+        },
+        {
+          "type": "heading",
+          "text": "AI can generate content. People create shared understanding."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine that AI prepares a clear project update. The sales team is concerned about a customer commitment, technology is worried about delivery risk and operations needs time to prepare. The update alone does not resolve those different priorities. Someone must listen, clarify the real concerns, explain trade-offs and help the group agree on a path forward."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why communication is more than speaking fluently or writing grammatically correct sentences. It includes asking good questions, listening without jumping to conclusions, adapting detail for different audiences, explaining uncertainty and checking that people have understood."
+        },
+        {
+          "type": "heading",
+          "text": "The communication skills that matter"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Clarity: explain the issue, the evidence and the decision needed without unnecessary complexity.",
+            "Listening: understand what someone is saying, what they are concerned about and what they may not have said directly.",
+            "Context: connect information to the customer, business goal, risk or decision it affects.",
+            "Adaptability: communicate differently with a customer, a technical colleague, a manager or a frontline team.",
+            "Constructive disagreement: challenge an idea respectfully, explain why and stay focused on the outcome."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Communicating with AI is part of the skill too"
+        },
+        {
+          "type": "paragraph",
+          "text": "Working with AI also requires communication. A useful prompt explains the context, the objective, the audience, the constraints and what a good result should look like. The user must then review the output, correct errors and take responsibility for how it is used."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same discipline helps in human conversations. Better context leads to better questions; better questions lead to better understanding; and better understanding supports better decisions."
+        },
+        {
+          "type": "heading",
+          "text": "What this means for students and professionals"
+        },
+        {
+          "type": "paragraph",
+          "text": "Students should practise explaining projects, describing their contribution and asking thoughtful questions—not only memorising interview answers. Professionals should practise presenting recommendations, writing concise updates, facilitating meetings and handling difficult conversations. Teams should make space for listening and alignment, not just faster content production."
+        },
+        {
+          "type": "quote",
+          "text": "The advantage is not simply being able to say more. It is helping the right people understand the right thing at the right time."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI may reduce the effort required to create a first draft. It does not remove the need to understand people, make meaning clear or build trust. In an AI-enabled workplace, communication is not a decorative soft skill. It is part of how work gets done."
+        }
+      ]
+    },
+    {
+      "slug": "interview-preparation-in-age-of-ai",
+      "title": "Interview Preparation in the Age of AI: Go Beyond the Perfect Resume",
+      "date": "2027-01-01",
+      "category": "Career Readiness",
+      "readTime": "5 min read",
+      "excerpt": "AI can help tailor a resume and practise interview questions. The real test is whether candidates can explain their experience, reasoning and decisions authentically.",
+      "published": true,
+      "featured": false,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Preparing for a job interview has changed. Candidates can use AI to compare a resume with a job description, improve the wording of their achievements, research a company and practise likely questions. Some employers also use technology to support parts of recruitment, such as application screening or preliminary assessments."
+        },
+        {
+          "type": "paragraph",
+          "text": "These tools can make preparation more accessible, but they also raise the bar. A polished resume is easier to produce than ever. What matters is whether the candidate can explain the experience behind it and show how they think when the conversation moves beyond prepared answers."
+        },
+        {
+          "type": "heading",
+          "text": "A resume should be accurate, relevant and explainable"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI can help identify relevant language in a job description and highlight experience that may deserve more attention. Use it to improve clarity, not to invent skills, inflate responsibilities or add keywords that you cannot defend. Every claim on your resume should be something you can explain with a real example."
+        },
+        {
+          "type": "heading",
+          "text": "Practise the thinking, not only the answer"
+        },
+        {
+          "type": "paragraph",
+          "text": "A common mistake is memorising a set of model answers. It can make a candidate sound rehearsed and leave them struggling when an interviewer asks a follow-up question. Instead, prepare the underlying stories: the situation, the problem, your responsibility, the options you considered, the action you took and the outcome."
+        },
+        {
+          "type": "paragraph",
+          "text": "The STAR structure—Situation, Task, Action and Result—can help organise an example. But the most important part is being precise about your own contribution. Explain what you did, why you chose that approach, what you learned and what you might do differently."
+        },
+        {
+          "type": "heading",
+          "text": "Use AI as a practice partner"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Paste the job description and ask AI to identify the main capabilities the role appears to require.",
+            "Ask for realistic questions based on the role, then answer them aloud in your own words.",
+            "Request follow-up questions that test the depth and consistency of your examples.",
+            "Review your answers for clarity, relevance and structure—not just length or impressive vocabulary.",
+            "Verify company, role and technical information from reliable sources before the interview."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Prepare for the human conversation"
+        },
+        {
+          "type": "paragraph",
+          "text": "An interview is also a conversation. Listen to the exact question, clarify it when needed and answer what was asked. If you do not know something, explain how you would approach finding the answer. Ask thoughtful questions about the role, team priorities and measures of success."
+        },
+        {
+          "type": "paragraph",
+          "text": "For roles involving collaboration, prepare examples of resolving disagreements, working with different functions, handling feedback and communicating a difficult decision. These examples help an interviewer understand how you work with people, not just what tools you know."
+        },
+        {
+          "type": "quote",
+          "text": "Use AI to prepare your thinking. Do not let it replace your experience, your judgement or your voice."
+        },
+        {
+          "type": "paragraph",
+          "text": "The strongest preparation combines technology with self-awareness. Let AI help you practise and organise your thoughts, but keep your examples truthful and your answers personal. A candidate does not need to sound perfect. They need to be clear, credible and able to explain the value they can bring."
+        }
+      ]
+    }
+  ]
+}
