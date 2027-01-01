@@ -116,7 +116,7 @@
     body.replaceChildren();
     (post.content || []).forEach(block => body.append(renderBlock(block)));
   }
-  fetch("blogs.json")
+  fetch("blogs.json?v=20270101-bom", { cache: "no-store" })
     .then(response => { if (!response.ok) throw new Error("Unable to load blog content."); return response.json(); })
     .then(data => {
       allPosts = (data.posts || []).filter(post => post.published === true).sort((a,b) => new Date(b.date) - new Date(a.date));
