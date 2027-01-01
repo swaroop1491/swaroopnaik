@@ -83,6 +83,32 @@
     document.title = post.title + " | Swaroop Naik";
     const description = document.querySelector('meta[name="description"]');
     if (description) description.setAttribute("content",post.excerpt || post.title);
+    const canonical = document.getElementById("canonicalUrl");
+    const articleUrl = window.location.origin + window.location.pathname + "?post=" + encodeURIComponent(post.slug);
+    if (canonical) canonical.setAttribute("href", articleUrl);
+    const setMeta = (selector, attribute, value) => {
+      const element = document.querySelector(selector);
+      if (element) element.setAttribute(attribute, value);
+    };
+    setMeta('meta[property="og:type"]',"content","article");
+    setMeta('meta[property="og:title"]',"content",post.title);
+    setMeta('meta[property="og:description"]',"content",post.excerpt || post.title);
+    setMeta('meta[property="og:url"]',"content",articleUrl);
+    setMeta('meta[name="twitter:title"]',"content",post.title);
+    setMeta('meta[name="twitter:description"]',"content",post.excerpt || post.title);
+    const structured = document.getElementById("blogStructuredData");
+    if (structured) {
+      structured.textContent = JSON.stringify({
+        "@context":"https://schema.org",
+        "@type":"BlogPosting",
+        "headline":post.title,
+        "description":post.excerpt || post.title,
+        "datePublished":post.date,
+        "author":{"@type":"Person","name":"Swaroop Naik","url":"https://swaroop1491.github.io/swaroopnaik/"},
+        "mainEntityOfPage":articleUrl,
+        "publisher":{"@type":"Person","name":"Swaroop Naik"}
+      });
+    }
     document.getElementById("articleMeta").textContent = [post.category,formatDate(post.date),post.readTime].filter(Boolean).join("  ·  ");
     document.getElementById("articleTitle").textContent = post.title;
     document.getElementById("articleExcerpt").textContent = post.excerpt || "";
