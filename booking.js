@@ -90,7 +90,7 @@
     const email=document.getElementById("bookingEmail").value.trim();
     const purpose=document.getElementById("bookingPurpose").value;
     const subject="Connect session request — "+selectedDate+" "+selectedTime+" IST";
-    const body=["Hello Swaroop,","","I would like to request a 30-minute connect session.","","Name: "+name,"Email: "+email,"Date: "+formatDate(selectedDate),"Time: "+selectedTime+" IST","Purpose: "+purpose,"","I understand this is a booking request and the session is confirmed only after your reply."].join("\\n");
+    const body=["Hello Swaroop,","","I would like to request a 30-minute connect session.","","Name: "+name,"Email: "+email,"Date: "+formatDate(selectedDate),"Time: "+selectedTime+" IST","Purpose: "+purpose,"","I understand this is a booking request and the session is confirmed only after your reply."].join("\n");
     status.textContent="Your email app will open with the request. Please send the email to complete your request.";
     window.location.href="mailto:snaik303@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
   });
