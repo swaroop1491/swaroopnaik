@@ -1,6 +1,96 @@
 {
   "posts": [
     {
+      "slug": "ai-changes-how-companies-reduce-bom-cost",
+      "title": "AI Should Change How Companies Think About BOM Cost",
+      "date": "2027-01-01",
+      "category": "AI & Business Transformation",
+      "readTime": "5 min read",
+      "excerpt": "Instead of relying only on periodic supplier negotiations and traditional cost-down exercises, companies can use AI to find cost opportunities across product design, sourcing and manufacturing—without compromising quality.",
+      "published": true,
+      "featured": false,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "For many manufacturing companies, reducing the Bill of Materials (BOM) cost is a familiar exercise. Teams review component prices, negotiate with suppliers, look for cheaper alternatives and run value-engineering workshops. These activities are important, but they often follow a traditional pattern: cost reduction happens during a review cycle, after many design and sourcing decisions have already been made."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI creates an opportunity to rethink that approach. Rather than treating BOM cost reduction as a periodic procurement activity, companies can make it a continuous, data-informed part of product and operational decision-making."
+        },
+        {
+          "type": "heading",
+          "text": "The limits of the traditional cost-down approach"
+        },
+        {
+          "type": "paragraph",
+          "text": "A component may be selected because it meets a specification, because a supplier has worked with the company for years or because it was used in the previous product version. Later, when cost pressure increases, procurement may be asked to negotiate a lower price or find an alternative. Engineering then has to assess whether the proposed change is technically acceptable."
+        },
+        {
+          "type": "paragraph",
+          "text": "This can create a slow, fragmented process. Engineering understands the design, procurement understands supplier pricing, manufacturing understands production constraints and finance understands the cost target. Each team sees part of the picture. By the time the numbers are consolidated, some opportunities may be difficult or expensive to act on."
+        },
+        {
+          "type": "heading",
+          "text": "AI can help teams see the whole cost picture"
+        },
+        {
+          "type": "paragraph",
+          "text": "With reliable product, supplier, quality and manufacturing data, AI can help teams explore questions that are difficult to answer manually at scale. Which components have similar specifications? Where are we buying comparable parts at different prices? Which materials have experienced price changes? Which components create repeated quality or scrap issues? What would happen to cost, lead time and risk if a design or supplier changed?"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI can support this work by analysing large sets of BOMs, identifying patterns in historical purchases, comparing approved alternatives, summarising supplier information and modelling different scenarios. It can also help teams spot where a small design change may reduce material usage, simplify assembly or lower production waste."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Design: explore alternative materials, component specifications and part consolidation early in the product lifecycle.",
+            "Sourcing: compare supplier prices, lead times, concentration risk and available approved alternatives.",
+            "Manufacturing: analyse scrap, rework, yield and process data to find avoidable cost.",
+            "Planning: examine demand patterns and inventory data to reduce excess stock and obsolescence.",
+            "Governance: track the expected savings alongside quality, compliance, reliability and delivery impacts."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "The objective is not simply to buy cheaper parts"
+        },
+        {
+          "type": "paragraph",
+          "text": "A lower component price does not automatically mean a lower total cost. A cheaper part may increase failure rates, require additional testing, slow down production or create supply risk. A material substitution may also affect regulatory compliance, product performance, warranty exposure or sustainability targets."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI should therefore help teams compare trade-offs, not make engineering decisions on its own. Recommendations need to be reviewed by the people accountable for product performance, quality, safety, procurement and operations. The savings must be real, measurable and sustainable."
+        },
+        {
+          "type": "heading",
+          "text": "What company leaders should change"
+        },
+        {
+          "type": "paragraph",
+          "text": "The first step is not to buy another AI tool. It is to bring the right data and people together around a clear cost objective. Start with a product family or a group of high-spend components. Connect the relevant BOM, purchase history, supplier, quality and manufacturing data. Identify a few use cases, check the recommendations with subject-matter experts and measure the validated savings against a baseline."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leaders should also involve engineering and procurement earlier in the design process. If cost is considered only after a product is designed, the available options may be limited. If cost, performance, availability and manufacturability are evaluated together from the beginning, teams have more room to make informed choices."
+        },
+        {
+          "type": "quote",
+          "text": "The opportunity is to move from asking suppliers for another price reduction to asking, with evidence, how the product itself can be made more cost-effective."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI will not remove the need for supplier relationships, engineering judgement or disciplined procurement. It can, however, help companies examine more options, connect information across functions and identify opportunities that may be hidden in large and disconnected datasets."
+        },
+        {
+          "type": "paragraph",
+          "text": "For manufacturers, the bigger shift is strategic: make BOM cost improvement a continuous, cross-functional capability—not just an annual negotiation target. Use AI to challenge assumptions, test alternatives and make better decisions earlier. The goal is not to compromise the product to reduce its cost. It is to design, source and manufacture it more intelligently."
+        }
+      ]
+    },
+    {
       "slug": "ai-is-merging-roles-go-deeper-in-your-domain",
       "title": "AI Is Merging Roles. Why Going Deeper in Your Domain Matters",
       "date": "2027-01-01",
