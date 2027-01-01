@@ -23,7 +23,7 @@
           <li class="nav-item"><a class="nav-link" href="#perspective">My perspective</a></li>
           <li class="nav-item"><a class="nav-link" href="#programmes">Programmes</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#insights">Insights</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="btn btn-nav ms-lg-2" href="#contact">Let's connect</a></li>
         </ul>
       </div>
@@ -121,12 +121,12 @@
       </div>
     </section>
 
-    <section class="section section-dark insights-section" id="insights">
+    <section class="section section-dark blog-preview-section" id="blog">
       <div class="container">
-        <div class="section-label section-label-light">06 / IDEAS & INSIGHTS</div>
-        <div class="section-heading-row"><h2>Thinking about work<br><span>in a changing world.</span></h2><p>Notes on AI, professional growth, communication and collaboration.</p></div>
-        <div class="insight-panel"><div><div class="insight-tag">A STARTING THOUGHT</div><h3>In the AI era, intelligence alone is not enough.</h3><p>AI can generate information and accelerate tasks. People create value when they can explain what matters, listen to different perspectives and work together to make things happen.</p></div><div class="insight-aside">AI<br>×<br>COMMUNICATION<br>×<br>COLLABORATION</div></div>
-        <a class="text-link" href="https://telcoshots.blogspot.com/" target="_blank" rel="noopener noreferrer">Read more of my writing <span aria-hidden="true">↗</span></a>
+        <div class="section-label section-label-light">06 / BLOG & INSIGHTS</div>
+        <div class="section-heading-row"><h2>Ideas worth sharing.<br><span>Lessons worth exploring.</span></h2><p>Writing about AI, communication, collaboration, career readiness and the changing world of work.</p></div>
+        <div id="blogPreview" class="blog-preview-grid" aria-live="polite"><p class="blog-loading">Loading latest articles…</p></div>
+        <div class="blog-preview-footer"><a class="btn btn-accent" href="blog.html">Visit the blog <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
 
@@ -141,5 +141,6 @@
   <footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© <span id="year"></span> Swaroop Naik</span><span>Technology, people and professional growth.</span></div></footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="blog.js"></script>
 </body>
 </html>
